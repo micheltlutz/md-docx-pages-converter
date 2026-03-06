@@ -1,0 +1,12 @@
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Generated example outputs
+examples/output/*
+!examples/output/README.md
